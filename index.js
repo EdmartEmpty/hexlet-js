@@ -1,4 +1,3 @@
-import sayHi from "./src";
+import sayHi from './src'
 
-sayBye();
- 
+sayHi()

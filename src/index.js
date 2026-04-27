@@ -1,11 +1,8 @@
-import _ from "lodash";
+import _ from 'lodash'
 
-
- const sayHi = () => {
-        console.log("Hello, Hexlet!");
-        console.log(_.last(["one", "two"]));
+const sayHi = () => {
+  console.log('Hello, Hexlet!')
+  console.log(_.last(['one', 'two']))
 }
 
-
-
-export default sayHi;
+export default sayHi

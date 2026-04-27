@@ -1,4 +1,4 @@
-import _ from "lodash";
+import sayHi from "./src";
 
-console.log("Hello, Hexlet!");
-console.log(_.last(["one", "two"]));
+sayBye();
+ 
